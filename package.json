@@ -1,0 +1,13 @@
+{
+  "name": "proyecto-nodejs",
+  "version": "1.0.0",
+  "description": "Proyecto de gestión de productos con FakeStore API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
